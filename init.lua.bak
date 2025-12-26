@@ -1,0 +1,34 @@
+require("johan.plugins-setup")
+require("johan.core.options")
+require("johan.core.keymaps")
+require("johan.core.python")
+require("johan.core.python-config")
+require("johan.core.colorscheme")
+
+-- Plugin configurations
+require("johan.plugins.comment")
+require("johan.plugins.nvim-tree")
+require("johan.plugins.lualine")
+require("johan.plugins.telescope")
+require("johan.plugins.nvim-cmp")
+require("johan.plugins.autopairs")
+require("johan.plugins.treesitter")
+require("johan.plugins.gitsigns")
+
+-- LSP configurations
+require("johan.plugins.mason")
+require("johan.plugins.lsp")
+require("johan.plugins.lspsaga")
+require("johan.plugins.null-ls")
+require("johan.plugins.mason-null-ls")
+
+-- Copilot configurations
+require("johan.plugins.copilot")
+require("johan.plugins.copilot-chat")
+require("johan.plugins.copilot-status")
+
+-- Debugging configurations
+require("johan.plugins.dap")
+require("johan.plugins.dap.dapui")
+require("johan.plugins.dap.python")
+require("johan.plugins.dap.javascript")
